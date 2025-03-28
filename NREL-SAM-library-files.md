@@ -1,5 +1,7 @@
 Files are sourced from [NREL SAM libraries](https://github.com/NREL/SAM/tree/develop/deploy)
 
+# CEC Inverters
+
 | version | count | SHA | notes |
 |---------|-------|-----|-------|
 |2018.11.11.r2|7214|bc0b83f|source flag and year appended to Name|
@@ -10,6 +12,24 @@ Files are sourced from [NREL SAM libraries](https://github.com/NREL/SAM/tree/dev
 |2020.2.29.r2.ssc.240|  |       |               |
 |2020.2.29.r2.ssc240|  |       |               |
 |2020.2.29.r3.ssc.242|  |       |               |
+|2020.11.29.r0.ssc.250| | | |
+|2020.11.29.r1.ssc.252| | | |
+
+# Sandia PV Modules
+
+| version | count | SHA | notes |
+|---------|-------|-----|-------|
+|2018.11.11.r2|523|164d2e7|initial dump|
+|2018.11.11.r3|523|164d2e7|unchanged|
+|2018.11.11.r4|523|164d2e7|unchanged|
+|2020.2.29_Release|523|7879fc3|unchanged|
+|2020.2.29.r1.ssc.238|523|164d2e7|unchanged|
+|2020.2.29.r2.ssc.240|523|164d2e7|unchanged|
+|2020.2.29.r2.ssc240|523|164d2e7|unchanged|
+|2020.2.29.r3.ssc.242|523|164d2e7|unchanged|
+|2020.11.29.r0.ssc.250|523|7879fc3|unchanged|
+|2020.11.29.r1.ssc.252|523|164d2e7|unchanged|
+
 
 # Upload Failed
 Manually correcting bad characters. Check the `pvfree.log` file using Azure SSH client in the portal. Use `grep Failed pvfree.log -C 1` to find upload failures. Then manually edit the bad entries in the original file and upload again.
