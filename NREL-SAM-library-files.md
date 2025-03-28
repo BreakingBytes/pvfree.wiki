@@ -14,6 +14,8 @@ Files are sourced from [NREL SAM libraries](https://github.com/NREL/SAM/tree/dev
 |2020.2.29.r3.ssc.242|  |       |               |
 |2020.11.29.r0.ssc.250| | | |
 |2020.11.29.r1.ssc.252| | | |
+|2020.11.29.r2.ssc.256| | | |
+|2021.12.02.r0.ssc.267| | | |
 
 # Sandia PV Modules
 
@@ -29,7 +31,8 @@ Files are sourced from [NREL SAM libraries](https://github.com/NREL/SAM/tree/dev
 |2020.2.29.r3.ssc.242|523|164d2e7|unchanged|
 |2020.11.29.r0.ssc.250|523|7879fc3|unchanged|
 |2020.11.29.r1.ssc.252|523|164d2e7|unchanged|
-
+|2020.11.29.r2.ssc.256|523|164d2e7|unchanged|
+|2021.12.02.r0.ssc.267|523|f12c82a|fixed commas in header row|
 
 # Upload Failed
 Manually correcting bad characters. Check the `pvfree.log` file using Azure SSH client in the portal. Use `grep Failed pvfree.log -C 1` to find upload failures. Then manually edit the bad entries in the original file and upload again.
