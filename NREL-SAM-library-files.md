@@ -17,6 +17,13 @@ Files are sourced from [NREL SAM libraries](https://github.com/NREL/SAM/tree/dev
 |2020.11.29.r2.ssc.256| | | |
 |2021.12.02.r0.ssc.267| | | |
 
+# CEC Modules
+
+| version | count | SHA | notes |
+|---------|-------|-----|-------|
+|2018.11.11.r2|21378|164d2e7|initial dump|
+
+
 # Sandia PV Modules
 
 | version | count | SHA | notes |
