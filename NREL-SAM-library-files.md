@@ -22,6 +22,7 @@ Files are sourced from [NREL SAM libraries](https://github.com/NREL/SAM/tree/dev
 |[2022.11.21.r1.ssc.279](https://github.com/NREL/SAM/blob/2022.11.21.r1.ssc.279/deploy/libraries/CEC%20Inverters.csv)|1398|238958d|no change|
 |[2022.11.21.r2.ssc.280](https://github.com/NREL/SAM/blob/2022.11.21.r2.ssc.280/deploy/libraries/CEC%20Inverters.csv)|1398|238958d|no change|
 |[2022.11.21.r3.ssc.280](https://github.com/NREL/SAM/blob/2022.11.21.r3.ssc.280/deploy/libraries/CEC%20Inverters.csv)|1398|238958d|[final release](https://sam.nrel.gov/download/version-2022-11-21.html)|
+|[2023.12.17.r0.ssc.288](https://github.com/NREL/SAM/blob/2023.12.17.r0.ssc.288/deploy/libraries/CEC%20Inverters.csv)|1654|[7b69b92](https://github.com/NREL/SAM/commit/7b69b9289e2e1525a01fa36007214b2a74fdccd6)|update CEC libraries|
 
 # CEC Modules
 
