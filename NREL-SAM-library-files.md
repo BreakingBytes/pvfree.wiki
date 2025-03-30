@@ -5,7 +5,7 @@ Files are sourced from [NREL SAM libraries](https://github.com/NREL/SAM/tree/dev
 | version | count | SHA | notes |
 |---------|-------|-----|-------|
 |[2018.11.11.r2](https://github.com/NREL/SAM/tree/2018.11.11.r2/deploy/libraries)|7214|bc0b83f|source flag and year appended to Name|
-|2018.11.11.r3|3264|aa60bc3|added CEC_Date and CEC_Type|
+|[2018.11.11.r3](https://github.com/NREL/SAM/blob/2018.11.11.r3/deploy/libraries)|3264|aa60bc3|added CEC_Date and CEC_Type|
 |2018.11.11.r4|3264|aa60bc3|no changes, [final release](https://sam.nrel.gov/download/version-2020-2-29.html)|
 |2020.2.29_Release|3412|6098919|ssc 327 release|
 |2020.2.29.r1.ssc.238|  |       |               |
