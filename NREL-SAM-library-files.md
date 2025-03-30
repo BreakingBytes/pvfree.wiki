@@ -7,7 +7,7 @@ Files are sourced from [NREL SAM libraries](https://github.com/NREL/SAM/tree/dev
 |[2018.11.11.r2](https://github.com/NREL/SAM/tree/2018.11.11.r2/deploy/libraries)|7214|[bc0b83f](https://github.com/NREL/SAM/commit/bc0b83f)|source flag and year appended to Name|
 |[2018.11.11.r3](https://github.com/NREL/SAM/blob/2018.11.11.r3/deploy/libraries)|3264|[aa60bc3](https://github.com/NREL/SAM/commit/aa60bc3)|added CEC_Date and CEC_Type|
 |[2018.11.11.r4](https://github.com/NREL/SAM/blob/2018.11.11.r4/deploy/libraries)|3264|aa60bc3|no changes, [final release](https://sam.nrel.gov/download/version-2020-2-29.html)|
-|[2020.2.29_Release](https://github.com/NREL/SAM/tree/2020.2.29_Release/deploy/libraries)|3412|[6098919](https://github.com/NREL/SAM/commit/6098919)|ssc 237 release|
+|[2020.2.29_Release](https://github.com/NREL/SAM/tree/2020.2.29_Release/deploy/libraries)|3412|[6098919](https://github.com/NREL/SAM/commit/6098919)|update CEC libraries, ssc 237 release|
 |[2020.2.29.r1.ssc.238](https://github.com/NREL/SAM/tree/2020.2.29.r1.ssc.238/deploy/libraries)|3412|6098919|no change|
 |[2020.2.29.r2.ssc.240](https://github.com/NREL/SAM/tree/2020.2.29.r2.ssc.240/deploy/libraries)|3412|[21dfe96](https://github.com/NREL/SAM/commit/21dfe96e837a3631add0bd0affa7465fcf2c367d)|update CEC libraries|
 |[2020.2.29.r2.ssc240](https://github.com/NREL/SAM/tree/2020.2.29.r2.ssc240/deploy/libraries)|3412|21dfe96|no change|
