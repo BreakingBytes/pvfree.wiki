@@ -11,7 +11,7 @@ Files are sourced from [NREL SAM libraries](https://github.com/NREL/SAM/tree/dev
 |2020.2.29.r1.ssc.238|  |       |               |
 |2020.2.29.r2.ssc.240|  |       |               |
 |2020.2.29.r2.ssc240|  |       |               |
-|2020.2.29.r3.ssc.242|  |       |               |
+|2020.2.29.r3.ssc.242|  |       |[final release](https://sam.nrel.gov/download/version-2020-2-29-1.html)|
 |2020.11.29.r0.ssc.250| | | |
 |2020.11.29.r1.ssc.252| | | |
 |2020.11.29.r2.ssc.256| | | |
