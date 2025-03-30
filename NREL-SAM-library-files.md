@@ -8,10 +8,10 @@ Files are sourced from [NREL SAM libraries](https://github.com/NREL/SAM/tree/dev
 |[2018.11.11.r3](https://github.com/NREL/SAM/blob/2018.11.11.r3/deploy/libraries)|3264|aa60bc3|added CEC_Date and CEC_Type|
 |[2018.11.11.r4](https://github.com/NREL/SAM/blob/2018.11.11.r4/deploy/libraries)|3264|aa60bc3|no changes, [final release](https://sam.nrel.gov/download/version-2020-2-29.html)|
 |[2020.2.29_Release](https://github.com/NREL/SAM/tree/2020.2.29_Release/deploy/libraries)|3412|6098919|ssc 237 release|
-|2020.2.29.r1.ssc.238|  |       |               |
-|2020.2.29.r2.ssc.240|  |       |               |
-|2020.2.29.r2.ssc240|  |       |               |
-|2020.2.29.r3.ssc.242|  |       |[final release](https://sam.nrel.gov/download/version-2020-2-29-1.html)|
+|2020.2.29.r1.ssc.238|3412|6098919|no change|
+|2020.2.29.r2.ssc.240|3412|[21dfe96](https://github.com/NREL/SAM/commit/21dfe96e837a3631add0bd0affa7465fcf2c367d)|update CEC libraries|
+|2020.2.29.r2.ssc240|3412|21dfe96|no change|
+|2020.2.29.r3.ssc.242|3412|21dfe96|no changes, [final release](https://sam.nrel.gov/download/version-2020-2-29-1.html)|
 |2020.11.29.r0.ssc.250| | | |
 |2020.11.29.r1.ssc.252| | | |
 |2020.11.29.r2.ssc.256| | | |
