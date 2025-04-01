@@ -29,15 +29,20 @@ Files are sourced from [NREL SAM libraries](https://github.com/NREL/SAM/tree/dev
 
 # CEC Modules
 
-|   tag   | count | SHA | version | date |
-|---------|-------|-----|---------|------|
-|   n/a   |21187|[0fdaceb](https://github.com/NREL/SAM/commit/0fdacebe55e473af62ebc427240540624bf7624b)|2018.10.29|11/4/2018|
-|2018.11.11.r2|21377|[bc0b83f](https://github.com/NREL/SAM/commit/bc0b83f)|2018.11.11|1/15/2019|
-|2018.11.11.r3|21535|[aa60bc3](https://github.com/NREL/SAM/commit/aa60bc3)|2018.11.11 r2|1/3/2019|
-|2018.11.11.r4|21535|aa60bc3|2018.11.11 r2|1/3/2019|
-|2020.2.29_Release|233108|[6098919](https://github.com/NREL/SAM/commit/6098919)|2019.12.19|12/19/2019|
-|2020.2.29.r1.ssc.238|233108|6098919|2019.12.19|12/19/2019|
-|2020.2.29.r2.ssc.240|233108|[21dfe96](https://github.com/NREL/SAM/commit/21dfe96e837a3631add0bd0affa7465fcf2c367d)|2019.12.19|12/19/2019|
+|   tag   | count | SHA | version | date | notes |
+|---------|-------|-----|---------|------|-------|
+|   n/a   |21187|[0fdaceb](https://github.com/NREL/SAM/commit/0fdacebe55e473af62ebc427240540624bf7624b)|2018.10.29|11/4/2018|initial dump|
+|2018.11.11.r2|21377|[bc0b83f](https://github.com/NREL/SAM/commit/bc0b83f)|2018.11.11|1/15/2019|update CEC libraries|
+|2018.11.11.r3|21535|[aa60bc3](https://github.com/NREL/SAM/commit/aa60bc3)|2018.11.11 r2|1/3/2019|update CEC libraries|
+|2018.11.11.r4|21535|aa60bc3|2018.11.11 r2|1/3/2019|unchanged|
+|2020.2.29_Release|233108|[6098919](https://github.com/NREL/SAM/commit/6098919)|2019.12.19|12/19/2019|update CEC libraries|
+|2020.2.29.r1.ssc.238|233108|6098919|2019.12.19|12/19/2019|unchanged|
+|2020.2.29.r2.ssc.240|233108|[21dfe96](https://github.com/NREL/SAM/commit/21dfe96e837a3631add0bd0affa7465fcf2c367d)|2019.12.19|12/19/2019|removed zeros, add manufacturer|
+|2020.2.29.r2.ssc240|233108|21dfe96|2019.12.19|12/19/2019|unchanged|
+|2020.2.29.r3.ssc.242|233108|21dfe96|2019.12.19|12/19/2019|unchanged|
+|2020.11.29.r0.ssc.250|24631|[e464bca](https://github.com/NREL/SAM/commit/e464bcabfb566b794d34152e8d7797ba6d4bdcf1)|2020.2.29 r3|11/25/2020||
+|2020.11.29.r1.ssc.252|24631|e464bca|2020.2.29 r3|11/25/2020|unchanged|
+|2020.11.29.r2.ssc.256|24631|e464bca|2020.2.29 r3|11/25/2020|unchanged|
 
 # Sandia PV Modules
 
