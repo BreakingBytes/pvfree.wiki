@@ -84,3 +84,6 @@ Files are sourced from [NREL SAM libraries](https://github.com/NREL/SAM/tree/dev
 
 # Upload Failed
 Manually correcting bad characters. Check the `pvfree.log` file using Azure SSH client in the portal. Use `grep Failed pvfree.log -C 1` to find upload failures. Then manually edit the bad entries in the original file and upload again.
+
+# Schneider 2018.11.11.r3-r4
+The [Conext CL-NA 18kW and 25kW](https://solar.se.com/us/en/product/conext-cl-18-25-na/) inverters have a voltage range 422[V]-528[V] in the SAM database which can't be parsed as a float, but the nominal voltage is given as 480[V].
