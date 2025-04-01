@@ -40,9 +40,14 @@ Files are sourced from [NREL SAM libraries](https://github.com/NREL/SAM/tree/dev
 |2020.2.29.r2.ssc.240|233108|[21dfe96](https://github.com/NREL/SAM/commit/21dfe96e837a3631add0bd0affa7465fcf2c367d)|2019.12.19|12/19/2019|removed zeros, add manufacturer|
 |2020.2.29.r2.ssc240|233108|21dfe96|2019.12.19|12/19/2019|unchanged|
 |2020.2.29.r3.ssc.242|233108|21dfe96|2019.12.19|12/19/2019|unchanged|
-|2020.11.29.r0.ssc.250|24631|[e464bca](https://github.com/NREL/SAM/commit/e464bcabfb566b794d34152e8d7797ba6d4bdcf1)|2020.2.29 r3|11/25/2020||
+|2020.11.29.r0.ssc.250|24631|[e464bca](https://github.com/NREL/SAM/commit/e464bcabfb566b794d34152e8d7797ba6d4bdcf1)|2020.2.29 r3|11/25/2020|update CEC libraries|
 |2020.11.29.r1.ssc.252|24631|e464bca|2020.2.29 r3|11/25/2020|unchanged|
 |2020.11.29.r2.ssc.256|24631|e464bca|2020.2.29 r3|11/25/2020|unchanged|
+|2021.12.02.r0.ssc.267|24631|e464bca|2020.2.29 r3|11/25/2020|unchanged|
+|2021.12.02.r1.ssc.268|16831|[75072a3](https://github.com/NREL/SAM/commit/75072a334fb26aaff5be189a584421b55d3a254e)|2021.12.02|12/1/2021|update CEC libraries|
+|2021.12.02.r2.ssc.274|16213|[af0d1cc](https://github.com/NREL/SAM/commit/af0d1cc00870f7700bd510014ae00eeeb8865289)|2021.12.02|5/28/2022|update CEC libraries|
+|2022.11.21.r0.ssc.278|16812|[d582dbc](https://github.com/NREL/SAM/commit/d582dbc78e56f4e8504a0ef477b7d27cb513e51f)|2021.12.02,11/16/2022|update CEC libraries|
+|2022.11.21.r1.ssc.279|16812|d582dbc|2021.12.02,11/16/2022|no change|
 
 # Sandia PV Modules
 
