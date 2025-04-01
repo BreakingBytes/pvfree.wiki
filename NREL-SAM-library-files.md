@@ -46,8 +46,14 @@ Files are sourced from [NREL SAM libraries](https://github.com/NREL/SAM/tree/dev
 |2021.12.02.r0.ssc.267|24631|e464bca|2020.2.29 r3|11/25/2020|unchanged|
 |2021.12.02.r1.ssc.268|16831|[75072a3](https://github.com/NREL/SAM/commit/75072a334fb26aaff5be189a584421b55d3a254e)|2021.12.02|12/1/2021|update CEC libraries|
 |2021.12.02.r2.ssc.274|16213|[af0d1cc](https://github.com/NREL/SAM/commit/af0d1cc00870f7700bd510014ae00eeeb8865289)|2021.12.02|5/28/2022|update CEC libraries|
-|2022.11.21.r0.ssc.278|16812|[d582dbc](https://github.com/NREL/SAM/commit/d582dbc78e56f4e8504a0ef477b7d27cb513e51f)|2021.12.02,11/16/2022|update CEC libraries|
-|2022.11.21.r1.ssc.279|16812|d582dbc|2021.12.02,11/16/2022|no change|
+|2022.11.21.r0.ssc.278|16812|[d582dbc](https://github.com/NREL/SAM/commit/d582dbc78e56f4e8504a0ef477b7d27cb513e51f)|2021.12.02|11/16/2022|update CEC libraries|
+|2022.11.21.r1.ssc.279|16812|d582dbc|2021.12.02|11/16/2022|no change|
+|2022.11.21.r2.ssc.280|16812|d582dbc|2021.12.02|11/16/2022|no change|
+|2022.11.21.r3.ssc.280|16812|d582dbc|2021.12.02|11/16/2022|no change|
+|2023.12.17.r0.ssc.288|16857|[ab381b4](https://github.com/NREL/SAM/commit/ab381b4a1a2b104f0136d9e03d2b4cf2949cb4a5)|2023.10.31|11/16/2022|update CEC libraries|
+|2023.12.17.r1.ssc.290|16857|ab381b4|2023.10.31|11/16/2022|no change|
+|2023.12.17.r2.ssc.292|16857|ab381b4|2023.10.31|11/16/2022|no change|
+|2024.12.12.r0.ssc.298|20743|[ec96c4b](https://github.com/NREL/SAM/commit/ec96c4b8dc9c9c34c9ccfa7efbc424b2636308eb)|2023.12.17|11/14/2024|update CEC libraries|
 
 # Sandia PV Modules
 
@@ -65,6 +71,16 @@ Files are sourced from [NREL SAM libraries](https://github.com/NREL/SAM/tree/dev
 |2020.11.29.r1.ssc.252|523|164d2e7|unchanged|
 |2020.11.29.r2.ssc.256|523|164d2e7|unchanged|
 |2021.12.02.r0.ssc.267|523|f12c82a|fixed commas in header row|
+|2021.12.02.r1.ssc.268|523|f12c82a|unchanged|
+|2021.12.02.r2.ssc.274|523|f12c82a|unchanged|
+|2022.11.21.r0.ssc.278|523|f12c82a|unchanged|
+|2022.11.21.r1.ssc.279|523|f12c82a|unchanged|
+|2022.11.21.r2.ssc.280|523|f12c82a|unchanged|
+|2022.11.21.r3.ssc.280|523|f12c82a|unchanged|
+|2023.12.17.r0.ssc.288|523|f12c82a|unchanged|
+|2023.12.17.r1.ssc.290|523|f12c82a|unchanged|
+|2023.12.17.r2.ssc.292|523|f12c82a|unchanged|
+|2024.12.12.r0.ssc.298|523|f12c82a|unchanged|
 
 # Upload Failed
 Manually correcting bad characters. Check the `pvfree.log` file using Azure SSH client in the portal. Use `grep Failed pvfree.log -C 1` to find upload failures. Then manually edit the bad entries in the original file and upload again.
