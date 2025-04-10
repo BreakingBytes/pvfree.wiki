@@ -35,11 +35,11 @@ Files are sourced from [NREL SAM libraries](https://github.com/NREL/SAM/tree/dev
 |2018.11.11.r2|21377|[bc0b83f](https://github.com/NREL/SAM/commit/bc0b83f)|2018.11.11|1/15/2019|update CEC libraries|
 |2018.11.11.r3|21535|[aa60bc3](https://github.com/NREL/SAM/commit/aa60bc3)|2018.11.11 r2|1/3/2019|update CEC libraries|
 |2018.11.11.r4|21535|aa60bc3|2018.11.11 r2|1/3/2019|unchanged|
-|2020.2.29_Release|233108|[6098919](https://github.com/NREL/SAM/commit/6098919)|2019.12.19|12/19/2019|update CEC libraries|
-|2020.2.29.r1.ssc.238|233108|6098919|2019.12.19|12/19/2019|unchanged|
-|2020.2.29.r2.ssc.240|233108|[21dfe96](https://github.com/NREL/SAM/commit/21dfe96e837a3631add0bd0affa7465fcf2c367d)|2019.12.19|12/19/2019|removed zeros, add manufacturer|
-|2020.2.29.r2.ssc240|233108|21dfe96|2019.12.19|12/19/2019|unchanged|
-|2020.2.29.r3.ssc.242|233108|21dfe96|2019.12.19|12/19/2019|unchanged|
+|2020.2.29_Release|23308|[6098919](https://github.com/NREL/SAM/commit/6098919)|2019.12.19|12/19/2019|update CEC libraries, *same as 2020.2.29.r2.ssc.240|
+|2020.2.29.r1.ssc.238|23308|6098919|2019.12.19|12/19/2019|unchanged|
+|2020.2.29.r2.ssc.240|23308|[21dfe96](https://github.com/NREL/SAM/commit/21dfe96e837a3631add0bd0affa7465fcf2c367d)|2019.12.19|12/19/2019|removed zeros, add manufacturer|
+|2020.2.29.r2.ssc240|23308|21dfe96|2019.12.19|12/19/2019|unchanged|
+|2020.2.29.r3.ssc.242|23308|21dfe96|2019.12.19|12/19/2019|unchanged|
 |2020.11.29.r0.ssc.250|24631|[e464bca](https://github.com/NREL/SAM/commit/e464bcabfb566b794d34152e8d7797ba6d4bdcf1)|2020.2.29 r3|11/25/2020|update CEC libraries|
 |2020.11.29.r1.ssc.252|24631|e464bca|2020.2.29 r3|11/25/2020|unchanged|
 |2020.11.29.r2.ssc.256|24631|e464bca|2020.2.29 r3|11/25/2020|unchanged|
@@ -54,6 +54,33 @@ Files are sourced from [NREL SAM libraries](https://github.com/NREL/SAM/tree/dev
 |2023.12.17.r1.ssc.290|16857|ab381b4|2023.10.31|11/16/2022|no change|
 |2023.12.17.r2.ssc.292|16857|ab381b4|2023.10.31|11/16/2022|no change|
 |2024.12.12.r0.ssc.298|20743|[ec96c4b](https://github.com/NREL/SAM/commit/ec96c4b8dc9c9c34c9ccfa7efbc424b2636308eb)|2023.12.17|11/14/2024|update CEC libraries|
+
+>*2020.2.29.r2.ssc.240 uploaded to pvfree instead of 2020.2.29_Release because they are the same. This was tested as follows:
+
+```python
+import numpy as np
+
+with open('CEC Modules_new.csv') as f, open('CEC Modules_old.csv') as g:
+    x, y = f.read(), g.read()
+
+test = {}
+
+for n, lines in enumerate(zip(xlines, ylines)):
+    if n < 3:
+        print(lines[1])
+        continue
+    xline, yline = (line.split(',') for line in lines)
+    if xline[0] == yline[0]:
+        test[xline[0]] = all(
+            np.isclose(float(a), float(b))
+            for a, b in zip(xline[2:-3], yline[3:-3]) if ((a != '') or (b != '')))
+
+all(test.values())
+# true
+
+len(test)
+# 23308
+```
 
 # Sandia PV Modules
 
