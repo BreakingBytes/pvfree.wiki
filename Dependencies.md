@@ -2,7 +2,7 @@
 
 These are bokeh, dj-database-url, Django, django-tastypie, gunicorn, pandas, psycopg2, pvlib, pytest-django, and whitenoise
 
-## bokeh (2.0.1)
+## bokeh (3.0.1)
 Used to make plots for detail module and inverter views.
 
 ### bokeh dependencies
@@ -11,7 +11,7 @@ Used to make plots for detail module and inverter views.
 ## dj-database-url (2.2.0)
 Used to create the Django database settings from the service URI for the Aiven PostgreSQL database instance.
 
-## Django (3.2.25 LTS)
+## Django (4.2.20 LTS)
 Django is the webframework, ORM, and template engine.
 
 ## django-tastypie (0.15.1)
@@ -34,17 +34,17 @@ Used in tests and API.
 * python-dateutil
 
 ## psycopg2 (2.8.5)
-Use with Django database backend for PostgreSQL.
+Use with Django database backend for PostgreSQL. Consider updating to psycopg3?
 
 ### pyscopg2 dependencies
 * libpq-dev
 
-## pvlib (0.9.5)
+## pvlib (0.10.5)
 Used in API and the detail pages.
 
 ### pvlib dependencies
-* numpy
-* scipy
+* numpy updated to 1.26.4
+* scipy updated to 1.13.1
 * pandas
 
 ## pytest-django
