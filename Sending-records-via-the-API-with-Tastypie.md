@@ -21,8 +21,8 @@ and `requests.post(api_url, data=r, headers=headers)` cases `500 internal server
 You only need two headers to authenticate and set the application type to JSON.
 
 ```python
-USERNAME = <from Django>
-API_KEY= <from Django Tastypie>
+USERNAME = '<from Django>'
+API_KEY= '<from Django Tastypie>'
 {'Authorization': f'ApiKey {USERNAME}:{API_KEY}',
  'Content-Type': 'application/json'}
 ```
