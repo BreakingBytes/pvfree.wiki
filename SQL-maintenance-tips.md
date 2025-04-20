@@ -17,7 +17,7 @@ or use
 sudo -u postgres psql travis_ci_test
 ```
 
-You should see `travis_ci_test=#`. If you leave off `travis_ci_test` then you will _not_ be able to access the tables. **Note**: you will _not_ be able to log into `psql` as the database user `travis` because in the default PostgreSQL configuration file, only the built-in `postgres` user can make peer connections. Other database users like `travis` can only connect using tcp/ip, which is how Django connects. There is no reason to edit the `/etc/postgresql/16/main/pg_hba.conf` file. **Leave it alone!**
+You should see `travis_ci_test=#`. If you leave off `travis_ci_test` then you will _not_ be able to access the tables. **Note**: you will _not_ be able to log into `psql` as the database user `travis` because in the default PostgreSQL configuration file, only the built-in `postgres` user can make peer connections. Other database users like `travis` can only connect using tcp/ip, which is how Django connects. There is no reason to edit the `/etc/postgresql/16/main/pg_hba.conf` file. **Leave it alone!** There is also a tool called [`pg_conftool`](https://manpages.ubuntu.com/manpages/focal/man1/pg_conftool.1.html) that will show or allow edits to other PostgreSQL configs. EG: `pg_conftool show all` displays PostgreSQL cluster configurations. **Just leave it alone!**
 
 # PostgreSQL
 To install on Ubuntu use `sudo apt install postgresql postgresql-contrib libpq-dev` and if not using conda, then also install Python headers `python3-dev` to build any extensions, eg: psycopg2, the Python binding.
