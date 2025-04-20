@@ -69,7 +69,7 @@ TRUNCATE <table name> RESTART IDENTITY;
 You might want to restart the index so that the first record is #1, versus some random number. Although this might break some folks code if they are querying the db by index instead of parameter "Name". Oh well.
 
 ## reset a sequence
-After failed attempts to write to the database or after deleting records you may wish to reset the index. The command below resets the index for the CEC Modules table in parameters to 21378.
+After failed attempts to write to the database or after deleting records you may wish to reset the index. The command below resets the index for the CEC Modules table in parameters to 21378. This [SO](https://stackoverflow.com/questions/5342440/reset-auto-increment-counter-in-postgres) answer has many examples.
 
 ```sql
 ALTER SEQUENCE parameters_cec_module_id_seq RESTART WITH 21378;
