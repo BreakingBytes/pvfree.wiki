@@ -122,6 +122,8 @@ class UserResource(ModelResource):
         allowed_methods = ['get']
 ```
 
+>Note: The Tastypie documentation explains that the `resource_name` is optional and if not specified, will automatically default to `user` by removing "Resource" from the name and lowering the case.
+
 Now we can add the `created_by` & `modified_by` related fields to the `CECModuleResource` so that Tastypie knows how to reference the user object when creating a `CEC_Module` object via the API.
 
 ```python
