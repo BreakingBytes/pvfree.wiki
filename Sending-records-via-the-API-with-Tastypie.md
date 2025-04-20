@@ -17,6 +17,21 @@ However, `requests.post(api_url, json=rjson, headers=headers)` causes `400 bad r
 and `requests.post(api_url, data=r, headers=headers)` cases `500 internal server error` and raises:
 >Request is not valid JSON.
 
+## headers
+You only need two headers to authenticate and set the application type to JSON.
+
+```python
+USERNAME = <from Django>
+API_KEY= <from Django Tastypie>
+{'Authorization': f'ApiKey {USERNAME}:{API_KEY}',
+ 'Content-Type': 'application/json'}
+```
+Get the username and API from the Django admin page. As explained in Tastypie [Authentication Options](https://django-tastypie.readthedocs.io/en/latest/authentication.html#authentication-options) you can set a signal to auto create an `ApiKey` when a new user is created
+```python
+# auto-create API keys
+signals.post_save.connect(create_api_key, sender=User)
+```
+
 # The request contents & format
 To send a JSON request, for the `/api/v1/cecmodule/` endpoint, the Python dictionary looks like this:
 
