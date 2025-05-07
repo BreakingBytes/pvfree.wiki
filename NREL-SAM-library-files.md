@@ -7,9 +7,9 @@ Files are sourced from [NREL SAM libraries](https://github.com/NREL/SAM/tree/dev
 |[2018.11.11.r2](https://github.com/NREL/SAM/tree/2018.11.11.r2/deploy/libraries)|7214|[bc0b83f](https://github.com/NREL/SAM/commit/bc0b83f)|source flag and year appended to Name|
 |[2018.11.11.r3](https://github.com/NREL/SAM/blob/2018.11.11.r3/deploy/libraries)|3264|[aa60bc3](https://github.com/NREL/SAM/commit/aa60bc3)|added CEC_Date and CEC_Type|
 |[2018.11.11.r4](https://github.com/NREL/SAM/blob/2018.11.11.r4/deploy/libraries)|3264|aa60bc3|no changes, [final release](https://sam.nrel.gov/download/version-2020-2-29.html)|
-|[2020.2.29_Release](https://github.com/NREL/SAM/tree/2020.2.29_Release/deploy/libraries)|3412|[6098919](https://github.com/NREL/SAM/commit/6098919)|update CEC libraries, ssc 237 release|
+|[2020.2.29_Release](https://github.com/NREL/SAM/tree/2020.2.29_Release/deploy/libraries)|3412|[6098919](https://github.com/NREL/SAM/commit/6098919)|update CEC libraries, *same as 2020.2.29.ssc.240, ssc 237 release|
 |[2020.2.29.r1.ssc.238](https://github.com/NREL/SAM/tree/2020.2.29.r1.ssc.238/deploy/libraries)|3412|6098919|no change|
-|[2020.2.29.r2.ssc.240](https://github.com/NREL/SAM/tree/2020.2.29.r2.ssc.240/deploy/libraries)|3412|[21dfe96](https://github.com/NREL/SAM/commit/21dfe96e837a3631add0bd0affa7465fcf2c367d)|update CEC libraries|
+|[2020.2.29.r2.ssc.240](https://github.com/NREL/SAM/tree/2020.2.29.r2.ssc.240/deploy/libraries)|3412|[21dfe96](https://github.com/NREL/SAM/commit/21dfe96e837a3631add0bd0affa7465fcf2c367d)|remove zeros|
 |[2020.2.29.r2.ssc240](https://github.com/NREL/SAM/tree/2020.2.29.r2.ssc240/deploy/libraries)|3412|21dfe96|no change|
 |[2020.2.29.r3.ssc.242](https://github.com/NREL/SAM/tree/2020.2.29.r3.ssc.242/deploy/libraries)|3412|21dfe96|no changes, [final release](https://sam.nrel.gov/download/version-2020-2-29-1.html)|
 |[2020.11.29.r0.ssc.250](https://github.com/NREL/SAM/blob/2020.11.29.r0.ssc.250/deploy/libraries/CEC%20Inverters.csv)|3786|[7f36ab4](https://github.com/NREL/SAM/commit/7f36ab42df330ebeddfb80dd0c405cc578fcdafc)|add CEC_hybrid|
@@ -26,6 +26,8 @@ Files are sourced from [NREL SAM libraries](https://github.com/NREL/SAM/tree/dev
 |[2023.12.17.r1.ssc.290](https://github.com/NREL/SAM/blob/2023.12.17.r1.ssc.290/deploy/libraries/CEC%20Inverters.csv)|1654|7b69b92|no change|
 |[2023.12.17.r2.ssc.292](https://github.com/NREL/SAM/blob/2023.12.17.r2.ssc.292/deploy/libraries/CEC%20Inverters.csv)|1654|7b69b92|no change, [final release](https://sam.nrel.gov/download/version-2023-12-17-1.html)|
 |[2024.12.12.r0.ssc.298](https://github.com/NREL/SAM/blob/2024.12.12.r0.ssc.298/deploy/libraries/CEC%20Inverters.csv)|2084|[c3d152e](https://github.com/NREL/SAM/commit/c3d152e54ddac0a468b73360ebdfefbc1b8ffb32)|update CEC libraries, [current release](https://sam.nrel.gov/download.html)|
+
+>*2020.2.29.r2.ssc.240 uploaded to pvfree instead of 2020.2.29_Release because they are the same.
 
 # CEC Modules
 
@@ -62,6 +64,7 @@ import numpy as np
 
 with open('CEC Modules_new.csv') as f, open('CEC Modules_old.csv') as g:
     x, y = f.read(), g.read()
+xlines, ylines = x.split('\n'), y.split('\n')
 
 test = {}
 
