@@ -27,7 +27,35 @@ Files are sourced from [NREL SAM libraries](https://github.com/NREL/SAM/tree/dev
 |[2023.12.17.r2.ssc.292](https://github.com/NREL/SAM/blob/2023.12.17.r2.ssc.292/deploy/libraries/CEC%20Inverters.csv)|1654|7b69b92|no change, [final release](https://sam.nrel.gov/download/version-2023-12-17-1.html)|
 |[2024.12.12.r0.ssc.298](https://github.com/NREL/SAM/blob/2024.12.12.r0.ssc.298/deploy/libraries/CEC%20Inverters.csv)|2084|[c3d152e](https://github.com/NREL/SAM/commit/c3d152e54ddac0a468b73360ebdfefbc1b8ffb32)|update CEC libraries, [current release](https://sam.nrel.gov/download.html)|
 
->*2020.2.29.r2.ssc.240 uploaded to pvfree instead of 2020.2.29_Release because they are the same.
+>*2020.2.29.r2.ssc.240 uploaded to pvfree instead of 2020.2.29_Release because they are the same. Tested as follows:
+
+```python
+import numpy as np
+
+with open('2020.2.29_Release\\CEC Inverters_SchneiderConext_18-25.csv') as f, open('2020.2.29.r2.ssc.240\\CEC Inverters_SchneiderConext_18-25.csv') as g:
+    x, y = f.read(), g.read()
+
+xlines, ylines = x.split('\n'), y.split('\n')
+
+test = {}
+
+for n, lines in enumerate(zip(xlines, ylines)):
+    if n < 3:
+        print(lines[1])
+        continue
+    xline, yline = (line.split(',') for line in lines)
+    if xline[0] == yline[0]:
+        if xline[0] == '': continue
+        test[xline[0]] = all(
+            np.isclose(float(a), float(b))
+            for a, b in zip(xline[1:13], yline[1:13]) if ((a != '') or (b != '')))
+
+all(test.values())
+# true
+
+len(test)
+# 3412
+```
 
 ## Schneider
 These two inverters have voltage ranges: 422 - 528 [V] changed in pvfree to 480[V].
