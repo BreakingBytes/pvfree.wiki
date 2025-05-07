@@ -29,6 +29,11 @@ Files are sourced from [NREL SAM libraries](https://github.com/NREL/SAM/tree/dev
 
 >*2020.2.29.r2.ssc.240 uploaded to pvfree instead of 2020.2.29_Release because they are the same.
 
+## Schneider
+These two inverters have voltage ranges: 422 - 528 [V] changed in pvfree to 480[V].
+* Schneider Electric Solar Inverters USA - Inc : Conext CL 18000NA
+* Schneider Electric Solar Inverters USA - Inc : Conext CL 25000NA
+
 # CEC Modules
 
 |   tag   | count | SHA | version | date | notes |
