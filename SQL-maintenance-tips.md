@@ -75,5 +75,84 @@ After failed attempts to write to the database or after deleting records you may
 ALTER SEQUENCE parameters_cec_module_id_seq RESTART WITH 21378;
 ```
 
-# chunking files 
-If using the upload helper, you will need to chunk the files into a size small enough to upload in the 3-minute window the server allows before it times out. There is a convenience script in the top level called `chunk_sam_param_tables.py` that takes a single argument, the file to chunk, and returns enumerated files that are chunks of the original file. You can also pass an argument to set the chunking size which defaults to 500 records. Then you can use the upload link on the navbar after logging in first, select the type of parameter and choose the file. Alternately you can use the API or the Django shell to upload records by writing code.
+FYI: According to the [PostgreSQL docs](https://www.postgresql.org/docs/15/sql-altersequence.html) `ALTER SEQUENCE <sequence> RESTART WITH <nextval>;` is similar to `setval();` except that it blocks concurrent transactions, while `setval();` allows them. See [Sequence Manipulation Functions](https://www.postgresql.org/docs/15/functions-sequence.html) for more on `setval();`.
+
+## update the index record values
+To update the `id` of records after a deletion or a failed POST leaves an empty index, use [`UPDATE`](https://www.postgresql.org/docs/15/sql-update.html):
+
+```sql
+defaultdb=> UPDATE parameters_cec_module SET id = 87405 WHERE id = 87406;
+# UPDATE 1
+defaultdb=> UPDATE parameters_cec_module SET id = 87406 WHERE id = 87407;
+UPDATE 1
+defaultdb=> UPDATE parameters_cec_module SET id = 87407 WHERE id = 87408;
+UPDATE 1
+defaultdb=> SELECT ("id", "Name", "Date", "Version") FROM parameters_cec_module WHERE id > 87400;
+                               row
+-----------------------------------------------------------------
+ (87401,"Andalay Solar ST165-1",2019-12-19,9)
+ (87402,"APOS Energy AP 200M",2019-12-19,9)
+ (87403,"Jiangsu Shunda PV-Tech SDM-170/(185)-72M",2019-12-19,9)
+ (87404,"Jiangsu Wanfeng PV WF260P-02A",2019-12-19,9)
+ (87405,"Jinko Solar Co._ Ltd JKM295M-60HB-V",2019-12-19,9)
+ (87406,"Topsun TS-S390SA1",2019-12-19,9)
+ (87407,"Topsun TS-S399VA1",2019-12-19,9)
+(7 rows)
+
+defaultdb=> ALTER SEQUENCE parameters_cec_module_id_seq RESTART WITH 87408;
+ALTER SEQUENCE
+```
+
+Don't forget to reset the index to restart at the new next value!
+
+>FYI: Use `\d <table>` get the schema of a table.
+
+```sql
+defaultdb=> \d parameters_cec_module
+                                        Table "public.parameters_cec_module"
+     Column     |          Type          | Collation | Nullable |                      Default
+----------------+------------------------+-----------+----------+---------------------------------------------------
+ id             | integer                |           | not null | nextval('parameters_cec_module_id_seq'::regclass)
+ Name           | character varying(100) |           | not null |
+ BIPV           | boolean                |           | not null |
+ Date           | date                   |           | not null |
+ T_NOCT         | double precision       |           | not null |
+ A_c            | double precision       |           | not null |
+ N_s            | integer                |           | not null |
+ I_sc_ref       | double precision       |           | not null |
+ V_oc_ref       | double precision       |           | not null |
+ I_mp_ref       | double precision       |           | not null |
+ V_mp_ref       | double precision       |           | not null |
+ alpha_sc       | double precision       |           | not null |
+ beta_oc        | double precision       |           | not null |
+ a_ref          | double precision       |           | not null |
+ I_L_ref        | double precision       |           | not null |
+ I_o_ref        | double precision       |           | not null |
+ R_s            | double precision       |           | not null |
+ R_sh_ref       | double precision       |           | not null |
+ Adjust         | double precision       |           | not null |
+ gamma_r        | double precision       |           | not null |
+ Version        | integer                |           | not null |
+ PTC            | double precision       |           | not null |
+ Technology     | integer                |           | not null |
+ Bifacial       | boolean                |           | not null |
+ Length         | double precision       |           |          |
+ STC            | double precision       |           | not null |
+ Width          | double precision       |           |          |
+ created_by_id  | integer                |           | not null |
+ created_on     | date                   |           | not null |
+ modified_by_id | integer                |           | not null |
+ modified_on    | date                   |           | not null |
+ Manufacturer   | character varying(100) |           | not null |
+Indexes:
+    "parameters_cec_module_pkey" PRIMARY KEY, btree (id)
+    "parameters_cec_module_Name_Date_Version_30e8b612_uniq" UNIQUE CONSTRAINT, btree ("Name", "Date", "Version")
+    "parameters_cec_module_created_by_id_85cfa2c2" btree (created_by_id)
+    "parameters_cec_module_modified_by_id_211ad02a" btree (modified_by_id)
+Foreign-key constraints:
+    "parameters_cec_module_created_by_id_85cfa2c2_fk_auth_user_id" FOREIGN KEY (created_by_id) REFERENCES auth_user(id) DEFERRABLE INITIALLY DEFERRED
+    "parameters_cec_module_modified_by_id_211ad02a_fk_auth_user_id" FOREIGN KEY (modified_by_id) REFERENCES auth_user(id) DEFERRABLE INITIALLY DEFERRED
+```
+
+# Aiven console
+PV Free uses Aiven for PostgreSQL. You must log in monthly to keep your account active or the database will be turned off, and you will need to manually restart it by visiting the console. Aiven will send an email before it deactivates the database.
