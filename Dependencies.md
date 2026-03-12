@@ -37,7 +37,16 @@ Used in tests and API.
 Use with Django database backend for PostgreSQL. Consider updating to psycopg3?
 
 ### pyscopg2 dependencies
+pyscopg depends on `pg_config` which is usually installed with libpq or may also require postgresql
+
+#### linux
 * libpq-dev
+
+#### macOS
+with homebrew
+
+* libpq (installs most current version, PostgreSQL-18 as of 2026-03-11)
+* postgresql@18 (match same version as libpq)
 
 ## pvlib (0.10.5)
 Used in API and the detail pages.
